@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Ngasak"
+title: "Latihan Puasa"
 author: "Hanif" 
 categories: [esagraf]
 tags: [puasa]
